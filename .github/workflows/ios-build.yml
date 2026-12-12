@@ -1,0 +1,76 @@
+﻿name: AURAL iOS Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Run unit tests (iOS Simulator)
+        run: |
+          set -euo pipefail
+          SIMULATOR_ID=$(xcrun simctl list devices available iPhone --json | python3 -c 'import json,sys
+          data=json.load(sys.stdin)
+          devices=[d for rt,ds in data.get("devices",{}).items() if "iOS" in rt for d in ds if d.get("isAvailable") and "iPhone" in d.get("name","")]
+          print(devices[0]["udid"] if devices else "")')
+          if [ -z "$SIMULATOR_ID" ]; then
+            echo "No available iPhone simulator found" >&2
+            xcrun simctl list devices available || true
+            exit 1
+          fi
+          echo "Using simulator ID: $SIMULATOR_ID"
+          xcodebuild \
+            -project AURAL.xcodeproj \
+            -scheme AURAL \
+            -configuration Debug \
+            -destination "id=$SIMULATOR_ID" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            test
+
+      - name: Build Release for generic iOS device (no code signing)
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project AURAL.xcodeproj \
+            -scheme AURAL \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/AURAL.app"
+          test -d "$APP_PATH"
+          rm -rf build/Payload
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          test -d build/Payload/AURAL.app
+          cd build
+          /usr/bin/zip -qry AURAL-unsigned.ipa Payload
+          test -f AURAL-unsigned.ipa
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AURAL-unsigned-ipa
+          path: build/AURAL-unsigned.ipa
+          if-no-files-found: error

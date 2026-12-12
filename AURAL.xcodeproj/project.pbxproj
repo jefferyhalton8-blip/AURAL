@@ -1,0 +1,752 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9E6D6F2A2F33FF92D5C5A9A4 /* AURALApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 324C8AA3DEC32FA359A40081 /* AURALApp.swift */; };
+		BF5E8E73749822891B5CF2DE /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75E13AADCB54AFEEF34E8793 /* RootTabView.swift */; };
+		B40CAC892416F65A99BD7CE2 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A58BA22597CE4F437F2E696E /* AuthModels.swift */; };
+		9387CE3D1A634640C7B1E7EB /* MusicSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F7AE01C227B11598654E0FB /* MusicSource.swift */; };
+		A001F419446EB6E7160127FF /* PlaybackState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF1E8B3B03E3029BDECCA94 /* PlaybackState.swift */; };
+		CB81804F16A0F7E702DCAB53 /* ProviderConnectionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B13F92FBC6755DCF30E501D5 /* ProviderConnectionState.swift */; };
+		BBA1F4B3CA62717FCD861CCE /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED14A00B94AF40126B891C5 /* Track.swift */; };
+		1AF9C464FB0981F17CA54E9C /* MusicProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7330B018C64A446F8BB56A0 /* MusicProvider.swift */; };
+		885F4B7D6E3F4FD4FFDCFFF6 /* PlaybackControlling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4910940053A9E683A85BA54D /* PlaybackControlling.swift */; };
+		2D906F0DCB168B849B50313F /* AuthenticationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC0550C0A87B8D21FA2A6EC /* AuthenticationManager.swift */; };
+		CF87F0CF78A9FA6F23DD7A30 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC502E76CD79CB007E9EF4AD /* HTTPClient.swift */; };
+		94C00491DBFB23102FA44C6A /* PlaybackCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA405C6EF4FDEA1A1F267705 /* PlaybackCoordinator.swift */; };
+		4D4F8C878F39CE8FEE3EA245 /* ProviderConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F844BF454E4C76909AF848F /* ProviderConfiguration.swift */; };
+		FD73AD89AF9F35A7AD282140 /* ProviderRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B47E73CC5FBED20DC8AD4A /* ProviderRegistry.swift */; };
+		082663840FB36C2F759AD7FC /* RecentTracksStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AE137F33B302EA13979AB27 /* RecentTracksStore.swift */; };
+		B1C80A0F19692F5807FE6C99 /* AURALTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FBAA7764D1740E6AE2DF51 /* AURALTheme.swift */; };
+		30AE59A8892F9BE936330E76 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 422FEC2F2477C43331B4F91F /* KeychainStore.swift */; };
+		2A5662F848CC6585F92936D1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C174B0995436ABBD3DAB4A /* HomeView.swift */; };
+		550F073E0E8D702184D954BF /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE9861668B778977BB312B30 /* HomeViewModel.swift */; };
+		D720947E059468C26623FE6F /* NowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6569956F291FD3AE293B200 /* NowPlayingView.swift */; };
+		E22A2EC5DA6514A1CC445711 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8972CBF4FD3AC07E3E83B17E /* PlayerViewModel.swift */; };
+		4DA7BCE1CD31A6CB88047F3D /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A314909B16BBC6F68765EA1C /* SearchView.swift */; };
+		0B294B8733102A27E6EB753F /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E8DA04B0EFFEDE9B6BDA41 /* SearchViewModel.swift */; };
+		2EBC7C8FEED7496B03375F1F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D915558EEEE2C02D27E8FAA /* SettingsView.swift */; };
+		0E4EF6B35C8E6C2203A21CE8 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFF29D969A4F317BC9733E1 /* SettingsViewModel.swift */; };
+		7DB197655818345C8635A338 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D279536990F4951B375EF4BC /* EmptyStateView.swift */; };
+		0FCCED93FBEB26D94F5594CF /* MiniPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5405AAFCAC659CF5F8904FA8 /* MiniPlayerView.swift */; };
+		B78AFCCB7F8C83CB1B0F328D /* SourcePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37F426413C6059DAECD3F0F /* SourcePicker.swift */; };
+		CE936F68A0CC77E8229C99F9 /* TrackRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A21829591EA7656420885E84 /* TrackRowView.swift */; };
+		51563620EE5168E0F1A03A0B /* SoundCloudModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CF04AA5E3C9EA86D3FF397A /* SoundCloudModels.swift */; };
+		1E2D1CE3F41E1744B46F0BD7 /* SoundCloudProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3E8CFF039139516EF9ED531 /* SoundCloudProvider.swift */; };
+		9CE200379FFB8FFF84F2C6A1 /* SpotifyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43284E87C7F6BDB1FB82F74 /* SpotifyModels.swift */; };
+		F1055AF1C8D641F83821662A /* SpotifyProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DF46D37736060B9F0AF1AC9 /* SpotifyProvider.swift */; };
+		A1A000000000000000000031 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1A000000000000000000030 /* Assets.xcassets */; };
+		DE1DDED2FECF91311F9B2A37 /* PlaybackStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20ED8C98F6DB4D2803E82EB0 /* PlaybackStateTests.swift */; };
+		62C10F282E2E53D1B39EF65C /* ProviderRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0432750FAE39C1D208C65191 /* ProviderRegistryTests.swift */; };
+		B1FCC2AA67B79ACBAACEC7D6 /* SearchViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FC9F62557C4DD4688C4F091 /* SearchViewModelTests.swift */; };
+		D028CBE53F1912C1EE880A81 /* TrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA36D67B479746CABFF72C34 /* TrackTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1A000000000000000000040 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1A000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1A000000000000000000004;
+			remoteInfo = AURAL;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		324C8AA3DEC32FA359A40081 /* AURALApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AURALApp.swift; sourceTree = "<group>"; };
+		75E13AADCB54AFEEF34E8793 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A58BA22597CE4F437F2E696E /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		7F7AE01C227B11598654E0FB /* MusicSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicSource.swift; sourceTree = "<group>"; };
+		3BF1E8B3B03E3029BDECCA94 /* PlaybackState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackState.swift; sourceTree = "<group>"; };
+		B13F92FBC6755DCF30E501D5 /* ProviderConnectionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderConnectionState.swift; sourceTree = "<group>"; };
+		3ED14A00B94AF40126B891C5 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
+		A7330B018C64A446F8BB56A0 /* MusicProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicProvider.swift; sourceTree = "<group>"; };
+		4910940053A9E683A85BA54D /* PlaybackControlling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackControlling.swift; sourceTree = "<group>"; };
+		4BC0550C0A87B8D21FA2A6EC /* AuthenticationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManager.swift; sourceTree = "<group>"; };
+		DC502E76CD79CB007E9EF4AD /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPClient.swift; sourceTree = "<group>"; };
+		EA405C6EF4FDEA1A1F267705 /* PlaybackCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackCoordinator.swift; sourceTree = "<group>"; };
+		2F844BF454E4C76909AF848F /* ProviderConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderConfiguration.swift; sourceTree = "<group>"; };
+		84B47E73CC5FBED20DC8AD4A /* ProviderRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderRegistry.swift; sourceTree = "<group>"; };
+		1AE137F33B302EA13979AB27 /* RecentTracksStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTracksStore.swift; sourceTree = "<group>"; };
+		62FBAA7764D1740E6AE2DF51 /* AURALTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AURALTheme.swift; sourceTree = "<group>"; };
+		422FEC2F2477C43331B4F91F /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		55C174B0995436ABBD3DAB4A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BE9861668B778977BB312B30 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		F6569956F291FD3AE293B200 /* NowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingView.swift; sourceTree = "<group>"; };
+		8972CBF4FD3AC07E3E83B17E /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		A314909B16BBC6F68765EA1C /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		20E8DA04B0EFFEDE9B6BDA41 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		1D915558EEEE2C02D27E8FAA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8AFF29D969A4F317BC9733E1 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		D279536990F4951B375EF4BC /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		5405AAFCAC659CF5F8904FA8 /* MiniPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniPlayerView.swift; sourceTree = "<group>"; };
+		C37F426413C6059DAECD3F0F /* SourcePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourcePicker.swift; sourceTree = "<group>"; };
+		A21829591EA7656420885E84 /* TrackRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackRowView.swift; sourceTree = "<group>"; };
+		2CF04AA5E3C9EA86D3FF397A /* SoundCloudModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundCloudModels.swift; sourceTree = "<group>"; };
+		E3E8CFF039139516EF9ED531 /* SoundCloudProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundCloudProvider.swift; sourceTree = "<group>"; };
+		F43284E87C7F6BDB1FB82F74 /* SpotifyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyModels.swift; sourceTree = "<group>"; };
+		0DF46D37736060B9F0AF1AC9 /* SpotifyProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyProvider.swift; sourceTree = "<group>"; };
+		A1A000000000000000000030 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20ED8C98F6DB4D2803E82EB0 /* PlaybackStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackStateTests.swift; sourceTree = "<group>"; };
+		0432750FAE39C1D208C65191 /* ProviderRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderRegistryTests.swift; sourceTree = "<group>"; };
+		7FC9F62557C4DD4688C4F091 /* SearchViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModelTests.swift; sourceTree = "<group>"; };
+		AA36D67B479746CABFF72C34 /* TrackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackTests.swift; sourceTree = "<group>"; };
+		A1A00000000000000000000E /* AURAL.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AURAL.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1A00000000000000000000F /* AURALTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AURALTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1A000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1A000000000000000000017 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1A000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A1A000000000000000000020 /* AURAL */,
+				A1A000000000000000000021 /* AURALTests */,
+				A1A000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1A000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1A00000000000000000000E /* AURAL.app */,
+				A1A00000000000000000000F /* AURALTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3E88237A020F086A9EE82E52 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1D915558EEEE2C02D27E8FAA /* SettingsView.swift */,
+				8AFF29D969A4F317BC9733E1 /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		4FF2B7C5377DDF47330AC184 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				A7330B018C64A446F8BB56A0 /* MusicProvider.swift */,
+				4910940053A9E683A85BA54D /* PlaybackControlling.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		566791993B0F9D9B5A736544 /* SoundCloud */ = {
+			isa = PBXGroup;
+			children = (
+				2CF04AA5E3C9EA86D3FF397A /* SoundCloudModels.swift */,
+				E3E8CFF039139516EF9ED531 /* SoundCloudProvider.swift */,
+			);
+			path = SoundCloud;
+			sourceTree = "<group>";
+		};
+		57D09F85C015BC7BE1E42EE2 /* Spotify */ = {
+			isa = PBXGroup;
+			children = (
+				F43284E87C7F6BDB1FB82F74 /* SpotifyModels.swift */,
+				0DF46D37736060B9F0AF1AC9 /* SpotifyProvider.swift */,
+			);
+			path = Spotify;
+			sourceTree = "<group>";
+		};
+		629C5D8DC873C41C35E996E4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4BC0550C0A87B8D21FA2A6EC /* AuthenticationManager.swift */,
+				DC502E76CD79CB007E9EF4AD /* HTTPClient.swift */,
+				EA405C6EF4FDEA1A1F267705 /* PlaybackCoordinator.swift */,
+				2F844BF454E4C76909AF848F /* ProviderConfiguration.swift */,
+				84B47E73CC5FBED20DC8AD4A /* ProviderRegistry.swift */,
+				1AE137F33B302EA13979AB27 /* RecentTracksStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		78D453767CE2FB8B66F077D0 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				A314909B16BBC6F68765EA1C /* SearchView.swift */,
+				20E8DA04B0EFFEDE9B6BDA41 /* SearchViewModel.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		8402458E76E0D2F42968C4EB /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				55C174B0995436ABBD3DAB4A /* HomeView.swift */,
+				BE9861668B778977BB312B30 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		868F6C080F0507954546B5B3 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				566791993B0F9D9B5A736544 /* 566791993B0F9D9B5A736544 */,
+				57D09F85C015BC7BE1E42EE2 /* 57D09F85C015BC7BE1E42EE2 */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		87DC55DB6923F3D3A13BEADF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				324C8AA3DEC32FA359A40081 /* AURALApp.swift */,
+				75E13AADCB54AFEEF34E8793 /* RootTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8DCA8AE8D67628789FF2090E /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				62FBAA7764D1740E6AE2DF51 /* AURALTheme.swift */,
+				422FEC2F2477C43331B4F91F /* KeychainStore.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A1A000000000000000000020 /* AURAL */ = {
+			isa = PBXGroup;
+			children = (
+				868F6C080F0507954546B5B3 /* 868F6C080F0507954546B5B3 */,
+				87DC55DB6923F3D3A13BEADF /* 87DC55DB6923F3D3A13BEADF */,
+				AD5DD4E1543AC2CCCC82A86F /* AD5DD4E1543AC2CCCC82A86F */,
+				EA7667CE9E21FCD2E449AEB4 /* EA7667CE9E21FCD2E449AEB4 */,
+				A1A000000000000000000022 /* Resources */,
+			);
+			path = AURAL;
+			sourceTree = "<group>";
+		};
+		A1A000000000000000000021 /* AURALTests */ = {
+			isa = PBXGroup;
+			children = (
+				20ED8C98F6DB4D2803E82EB0 /* PlaybackStateTests.swift */,
+				0432750FAE39C1D208C65191 /* ProviderRegistryTests.swift */,
+				7FC9F62557C4DD4688C4F091 /* SearchViewModelTests.swift */,
+				AA36D67B479746CABFF72C34 /* TrackTests.swift */,
+			);
+			path = AURALTests;
+			sourceTree = "<group>";
+		};
+		A1A000000000000000000022 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1A000000000000000000030 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A8B0FD2BBBA263936E17ADDC /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				F6569956F291FD3AE293B200 /* NowPlayingView.swift */,
+				8972CBF4FD3AC07E3E83B17E /* PlayerViewModel.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		AD5DD4E1543AC2CCCC82A86F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4FF2B7C5377DDF47330AC184 /* 4FF2B7C5377DDF47330AC184 */,
+				629C5D8DC873C41C35E996E4 /* 629C5D8DC873C41C35E996E4 */,
+				8DCA8AE8D67628789FF2090E /* 8DCA8AE8D67628789FF2090E */,
+				E56B5814E4ED22665CFAD6FD /* E56B5814E4ED22665CFAD6FD */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E56B5814E4ED22665CFAD6FD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A58BA22597CE4F437F2E696E /* AuthModels.swift */,
+				7F7AE01C227B11598654E0FB /* MusicSource.swift */,
+				3BF1E8B3B03E3029BDECCA94 /* PlaybackState.swift */,
+				B13F92FBC6755DCF30E501D5 /* ProviderConnectionState.swift */,
+				3ED14A00B94AF40126B891C5 /* Track.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EA7667CE9E21FCD2E449AEB4 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3E88237A020F086A9EE82E52 /* 3E88237A020F086A9EE82E52 */,
+				78D453767CE2FB8B66F077D0 /* 78D453767CE2FB8B66F077D0 */,
+				8402458E76E0D2F42968C4EB /* 8402458E76E0D2F42968C4EB */,
+				A8B0FD2BBBA263936E17ADDC /* A8B0FD2BBBA263936E17ADDC */,
+				FCD6A46781E4CBF8D65E6FFB /* FCD6A46781E4CBF8D65E6FFB */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		FCD6A46781E4CBF8D65E6FFB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D279536990F4951B375EF4BC /* EmptyStateView.swift */,
+				5405AAFCAC659CF5F8904FA8 /* MiniPlayerView.swift */,
+				C37F426413C6059DAECD3F0F /* SourcePicker.swift */,
+				A21829591EA7656420885E84 /* TrackRowView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1A000000000000000000004 /* AURAL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1A00000000000000000000A /* Build configuration list for PBXNativeTarget "AURAL" */;
+			buildPhases = (
+				A1A000000000000000000006 /* Sources */,
+				A1A000000000000000000007 /* Frameworks */,
+				A1A000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AURAL;
+			productName = AURAL;
+			productReference = A1A00000000000000000000E /* AURAL.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1A000000000000000000005 /* AURALTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1A00000000000000000000B /* Build configuration list for PBXNativeTarget "AURALTests" */;
+			buildPhases = (
+				A1A000000000000000000016 /* Sources */,
+				A1A000000000000000000017 /* Frameworks */,
+				A1A000000000000000000018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1A000000000000000000041 /* PBXTargetDependency */,
+			);
+			name = AURALTests;
+			productName = AURALTests;
+			productReference = A1A00000000000000000000F /* AURALTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1A000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1A000000000000000000004 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A1A000000000000000000005 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A1A000000000000000000004;
+					};
+				};
+			};
+			buildConfigurationList = A1A000000000000000000009 /* Build configuration list for PBXProject "AURAL" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1A000000000000000000002;
+			productRefGroup = A1A000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1A000000000000000000004 /* AURAL */,
+				A1A000000000000000000005 /* AURALTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1A000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1A000000000000000000031 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1A000000000000000000018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1A000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E6D6F2A2F33FF92D5C5A9A4 /* AURALApp.swift in Sources */,
+				BF5E8E73749822891B5CF2DE /* RootTabView.swift in Sources */,
+				B40CAC892416F65A99BD7CE2 /* AuthModels.swift in Sources */,
+				9387CE3D1A634640C7B1E7EB /* MusicSource.swift in Sources */,
+				A001F419446EB6E7160127FF /* PlaybackState.swift in Sources */,
+				CB81804F16A0F7E702DCAB53 /* ProviderConnectionState.swift in Sources */,
+				BBA1F4B3CA62717FCD861CCE /* Track.swift in Sources */,
+				1AF9C464FB0981F17CA54E9C /* MusicProvider.swift in Sources */,
+				885F4B7D6E3F4FD4FFDCFFF6 /* PlaybackControlling.swift in Sources */,
+				2D906F0DCB168B849B50313F /* AuthenticationManager.swift in Sources */,
+				CF87F0CF78A9FA6F23DD7A30 /* HTTPClient.swift in Sources */,
+				94C00491DBFB23102FA44C6A /* PlaybackCoordinator.swift in Sources */,
+				4D4F8C878F39CE8FEE3EA245 /* ProviderConfiguration.swift in Sources */,
+				FD73AD89AF9F35A7AD282140 /* ProviderRegistry.swift in Sources */,
+				082663840FB36C2F759AD7FC /* RecentTracksStore.swift in Sources */,
+				B1C80A0F19692F5807FE6C99 /* AURALTheme.swift in Sources */,
+				30AE59A8892F9BE936330E76 /* KeychainStore.swift in Sources */,
+				2A5662F848CC6585F92936D1 /* HomeView.swift in Sources */,
+				550F073E0E8D702184D954BF /* HomeViewModel.swift in Sources */,
+				D720947E059468C26623FE6F /* NowPlayingView.swift in Sources */,
+				E22A2EC5DA6514A1CC445711 /* PlayerViewModel.swift in Sources */,
+				4DA7BCE1CD31A6CB88047F3D /* SearchView.swift in Sources */,
+				0B294B8733102A27E6EB753F /* SearchViewModel.swift in Sources */,
+				2EBC7C8FEED7496B03375F1F /* SettingsView.swift in Sources */,
+				0E4EF6B35C8E6C2203A21CE8 /* SettingsViewModel.swift in Sources */,
+				7DB197655818345C8635A338 /* EmptyStateView.swift in Sources */,
+				0FCCED93FBEB26D94F5594CF /* MiniPlayerView.swift in Sources */,
+				B78AFCCB7F8C83CB1B0F328D /* SourcePicker.swift in Sources */,
+				CE936F68A0CC77E8229C99F9 /* TrackRowView.swift in Sources */,
+				51563620EE5168E0F1A03A0B /* SoundCloudModels.swift in Sources */,
+				1E2D1CE3F41E1744B46F0BD7 /* SoundCloudProvider.swift in Sources */,
+				9CE200379FFB8FFF84F2C6A1 /* SpotifyModels.swift in Sources */,
+				F1055AF1C8D641F83821662A /* SpotifyProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1A000000000000000000016 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE1DDED2FECF91311F9B2A37 /* PlaybackStateTests.swift in Sources */,
+				62C10F282E2E53D1B39EF65C /* ProviderRegistryTests.swift in Sources */,
+				B1FCC2AA67B79ACBAACEC7D6 /* SearchViewModelTests.swift in Sources */,
+				D028CBE53F1912C1EE880A81 /* TrackTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1A000000000000000000041 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1A000000000000000000004 /* AURAL */;
+			targetProxy = A1A000000000000000000040 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1A0000000000000000000A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A1A0000000000000000000A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1A0000000000000000000B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AURAL;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				INFOPLIST_KEY_SPOTIFY_CLIENT_ID = "$(SPOTIFY_CLIENT_ID)";
+				INFOPLIST_KEY_SPOTIFY_REDIRECT_URI = "$(SPOTIFY_REDIRECT_URI)";
+				INFOPLIST_KEY_SOUNDCLOUD_CLIENT_ID = "$(SOUNDCLOUD_CLIENT_ID)";
+				INFOPLIST_KEY_SOUNDCLOUD_REDIRECT_URI = "$(SOUNDCLOUD_REDIRECT_URI)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aural.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SOUNDCLOUD_CLIENT_ID = "";
+				SOUNDCLOUD_REDIRECT_URI = "aural://soundcloud-callback";
+				SPOTIFY_CLIENT_ID = "";
+				SPOTIFY_REDIRECT_URI = "aural://spotify-callback";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1A0000000000000000000B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AURAL;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				INFOPLIST_KEY_SPOTIFY_CLIENT_ID = "$(SPOTIFY_CLIENT_ID)";
+				INFOPLIST_KEY_SPOTIFY_REDIRECT_URI = "$(SPOTIFY_REDIRECT_URI)";
+				INFOPLIST_KEY_SOUNDCLOUD_CLIENT_ID = "$(SOUNDCLOUD_CLIENT_ID)";
+				INFOPLIST_KEY_SOUNDCLOUD_REDIRECT_URI = "$(SOUNDCLOUD_REDIRECT_URI)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aural.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SOUNDCLOUD_CLIENT_ID = "";
+				SOUNDCLOUD_REDIRECT_URI = "aural://soundcloud-callback";
+				SPOTIFY_CLIENT_ID = "";
+				SPOTIFY_REDIRECT_URI = "aural://spotify-callback";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A1A0000000000000000000C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aural.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AURAL.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AURAL";
+			};
+			name = Debug;
+		};
+		A1A0000000000000000000C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aural.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AURAL.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AURAL";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1A000000000000000000009 /* Build configuration list for PBXProject "AURAL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1A0000000000000000000A1 /* Debug */,
+				A1A0000000000000000000A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1A00000000000000000000A /* Build configuration list for PBXNativeTarget "AURAL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1A0000000000000000000B1 /* Debug */,
+				A1A0000000000000000000B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1A00000000000000000000B /* Build configuration list for PBXNativeTarget "AURALTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1A0000000000000000000C1 /* Debug */,
+				A1A0000000000000000000C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1A000000000000000000001 /* Project object */;
+}

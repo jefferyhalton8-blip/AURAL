@@ -1,0 +1,25 @@
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+
+# Build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftPM
+.swiftpm/
+.build/
+
+# Local config (secrets)
+Config.local.xcconfig
+Secrets.xcconfig
+.env
+
+# Local tool logs
+Saved/
